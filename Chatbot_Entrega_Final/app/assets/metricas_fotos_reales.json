@@ -1,0 +1,65 @@
+{
+ "fotos_totales": 30,
+ "fotos_validas": 30,
+ "rechazadas_validacion": 0,
+ "aceptadas_filtro_dominio": 0.9667,
+ "mejor_preparacion": "Preparación original",
+ "comparacion": [
+  {
+   "preparacion": "Preparación original",
+   "fotos": 30,
+   "accuracy_clase": 0.4,
+   "f1_clase": 0.3546,
+   "accuracy_prenda": 0.6,
+   "precision_prenda": 0.7262,
+   "recall_prenda": 0.537,
+   "f1_prenda": 0.5438,
+   "respuestas_seguras": 0.6667,
+   "accuracy_prenda_en_respuestas_seguras": 0.75
+  },
+  {
+   "preparacion": "Preparación con recorte",
+   "fotos": 30,
+   "accuracy_clase": 0.4,
+   "f1_clase": 0.3705,
+   "accuracy_prenda": 0.5333,
+   "precision_prenda": 0.5731,
+   "recall_prenda": 0.4815,
+   "f1_prenda": 0.4892,
+   "respuestas_seguras": 0.6667,
+   "accuracy_prenda_en_respuestas_seguras": 0.7
+  }
+ ],
+ "por_prenda": [
+  {
+   "prenda_real": "accessories",
+   "accuracy": 0.3333,
+   "fotos": 3
+  },
+  {
+   "prenda_real": "dress",
+   "accuracy": 0.6667,
+   "fotos": 3
+  },
+  {
+   "prenda_real": "jacket",
+   "accuracy": 0.1667,
+   "fotos": 6
+  },
+  {
+   "prenda_real": "pants",
+   "accuracy": 0.3333,
+   "fotos": 3
+  },
+  {
+   "prenda_real": "shirt",
+   "accuracy": 0.8333,
+   "fotos": 6
+  },
+  {
+   "prenda_real": "shoes",
+   "accuracy": 0.8889,
+   "fotos": 9
+  }
+ ]
+}

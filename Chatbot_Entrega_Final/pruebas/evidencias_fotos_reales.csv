@@ -1,0 +1,31 @@
+﻿foto,clase_real,prenda_real,valida,motivo_rechazo,filtro_dominio_acepta,categoria_imagenet,clase_original,prenda_original,probabilidad_original,clase_recorte,prenda_recorte,probabilidad_recorte
+ankle_boot/ankle_boot_1.avif,Ankle boot,shoes,True,,True,clog,Sandal,shoes,0.998,Sandal,shoes,0.999
+ankle_boot/ankle_boot_2.avif,Ankle boot,shoes,True,,True,cowboy boot,Shirt,shirt,0.796,Shirt,shirt,0.577
+ankle_boot/ankle_boot_3.avif,Ankle boot,shoes,True,,True,clog,Sandal,shoes,0.588,Sandal,shoes,0.679
+bag/bag_1.avif,Bag,accessories,True,,True,mailbag,Shirt,shirt,0.841,Shirt,shirt,0.704
+bag/bag_2.jpg,Bag,accessories,True,,True,overskirt,Bag,accessories,0.725,Bag,accessories,0.753
+bag/bag_3.avif,Bag,accessories,True,,True,purse,Shirt,shirt,0.443,Sandal,shoes,0.45
+coat/coat_1.avif,Coat,jacket,True,,True,trench coat,Shirt,shirt,0.587,Shirt,shirt,0.502
+coat/coat_2.avif,Coat,jacket,True,,True,cloak,Dress,dress,0.283,Trouser,pants,0.334
+coat/coat_3.avif,Coat,jacket,True,,True,trench coat,Dress,dress,0.842,Dress,dress,0.648
+dress/dress_1.avif,Dress,dress,True,,True,gown,Dress,dress,0.983,Dress,dress,0.97
+dress/dress_2.avif,Dress,dress,True,,True,gown,Dress,dress,0.978,Dress,dress,0.973
+dress/dress_3.avif,Dress,dress,True,,True,gown,Shirt,shirt,0.325,Shirt,shirt,0.533
+pullover/pullover_1.avif,Pullover,jacket,True,,True,cardigan,Shirt,shirt,0.969,Shirt,shirt,0.788
+pullover/pullover_2.avif,Pullover,jacket,True,,True,cardigan,Coat,jacket,0.426,Coat,jacket,0.395
+pullover/pullover_3.avif,Pullover,jacket,True,,True,cardigan,Shirt,shirt,0.744,Shirt,shirt,0.716
+sandal/sandal_1.avif,Sandal,shoes,True,,True,clog,Sandal,shoes,0.92,Sandal,shoes,0.788
+sandal/sandal_2.avif,Sandal,shoes,True,,True,sandal,Sandal,shoes,0.962,Sandal,shoes,0.996
+sandal/sandal_3.avif,Sandal,shoes,True,,False,iron,Sandal,shoes,0.726,Sandal,shoes,0.639
+shirt/shirt_1.avif,Shirt,shirt,True,,True,poncho,Shirt,shirt,0.857,Shirt,shirt,0.99
+shirt/shirt_2.avif,Shirt,shirt,True,,True,cardigan,Shirt,shirt,0.605,Coat,jacket,0.566
+shirt/shirt_3.avif,Shirt,shirt,True,,True,vestment,Shirt,shirt,0.765,Shirt,shirt,0.577
+sneaker/sneaker_1.avif,Sneaker,shoes,True,,True,running shoe,Sandal,shoes,0.445,Sneaker,shoes,0.617
+sneaker/sneaker_2.avif,Sneaker,shoes,True,,True,running shoe,Sandal,shoes,0.681,Sandal,shoes,0.758
+sneaker/sneaker_3.avif,Sneaker,shoes,True,,True,sandal,Sneaker,shoes,0.678,Sneaker,shoes,0.826
+t-shirt_top/t-shirt_top_1.avif,T-shirt/top,shirt,True,,True,jersey,Shirt,shirt,0.88,Coat,jacket,0.698
+t-shirt_top/t-shirt_top_2.avif,T-shirt/top,shirt,True,,True,gown,Pullover,jacket,0.566,Pullover,jacket,0.568
+t-shirt_top/t-shirt_top_3.avif,T-shirt/top,shirt,True,,True,jersey,T-shirt/top,shirt,0.893,T-shirt/top,shirt,0.882
+trouser/trouser_1.avif,Trouser,pants,True,,True,jean,Trouser,pants,0.678,Trouser,pants,0.809
+trouser/trouser_2.avif,Trouser,pants,True,,True,swimming trunks,Shirt,shirt,0.535,Dress,dress,0.437
+trouser/trouser_3.avif,Trouser,pants,True,,True,pajama,Shirt,shirt,0.583,Shirt,shirt,0.615

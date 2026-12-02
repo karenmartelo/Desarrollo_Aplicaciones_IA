@@ -1,0 +1,291 @@
+{
+ "DATOS_TIENDA": {
+  "website": "www.ourstore.com",
+  "support_email": "support@ourstore.com",
+  "support_phone": "1-800-555-0123",
+  "support_hours": "Monday to Friday, 9 a.m. to 6 p.m. (CT)",
+  "standard_shipping": "5 to 7 business days",
+  "express_shipping": "2 to 3 business days",
+  "free_shipping_min": "$75",
+  "return_window": "30 days",
+  "refund_time": "5 to 10 business days",
+  "cancellation_window": "before your order ships",
+  "cancellation_fee": "no fee"
+ },
+ "RESPUESTAS": {
+  "create_account": [
+   "Happy to help you get started! Just go to {website}, click on 'Sign up' and fill in your name, email and a password. It only takes a minute.",
+   "Creating an account is quick and easy. Head over to {website}, choose 'Sign up' and follow the steps. Once you're in, you'll be able to track your orders and save your addresses."
+  ],
+  "delete_account": [
+   "I'm sorry to see you go. To make sure everything is handled safely, I'll connect you with a member of our team who can help you close your account.",
+   "Thanks for letting us know. Account deletion needs to be confirmed by our support team, so I'm passing your request to an agent who will reach out shortly."
+  ],
+  "edit_account": [
+   "Sure thing! Sign in at {website}, go to 'My account' and click 'Edit profile' to update your details. Don't forget to save your changes.",
+   "You can update your name, email or phone number anytime from 'My account' at {website}. Just click 'Edit profile' and save when you're done."
+  ],
+  "recover_password": [
+   "No worries, it happens! Go to {website}, click 'Sign in' and then 'Forgot password'. We'll send you an email with a link to create a new one.",
+   "Let's get you back in. Click 'Forgot password' on the sign-in page at {website} and check your inbox for the reset link. If you don't see it, take a look at your spam folder."
+  ],
+  "registration_problems": [
+   "Sorry you're having trouble signing up. Please make sure your email isn't already registered and that your password has at least 8 characters. If it still doesn't work, write to us at {support_email} and we'll sort it out.",
+   "That's frustrating, let's fix it. Try refreshing the page or using a different browser. If the problem continues, our team can help you at {support_email}."
+  ],
+  "switch_account": [
+   "To switch accounts, just sign out from 'My account' at {website} and sign back in with the other email.",
+   "Sure! Sign out of your current account and then sign in with the one you'd like to use. Your orders and addresses stay saved in each account."
+  ],
+  "check_cancellation_fee": [
+   "Good news, there's {cancellation_fee} for canceling an order as long as you do it {cancellation_window}.",
+   "Canceling an order has {cancellation_fee} if it's done {cancellation_window}. If it has already shipped, you can return it within {return_window} instead."
+  ],
+  "contact_customer_service": [
+   "You can reach our customer service team at {support_email} or call us at {support_phone}, {support_hours}.",
+   "We're happy to help! Write to us at {support_email} or give us a call at {support_phone}. Our hours are {support_hours}."
+  ],
+  "contact_human_agent": [
+   "Of course! I'm connecting you with one of our agents right now. They'll be able to see our conversation, so you won't have to repeat anything.",
+   "Sure, let me pass you to a member of our team. Please hold on for a moment while an agent joins the chat."
+  ],
+  "delivery_options": [
+   "We offer standard shipping ({standard_shipping}) and express shipping ({express_shipping}). Standard shipping is free on orders over {free_shipping_min}.",
+   "You can choose between standard delivery, which takes {standard_shipping}, and express delivery, which takes {express_shipping}. You'll see both options at checkout."
+  ],
+  "delivery_period": [
+   "Standard orders usually arrive in {standard_shipping}, and express orders in {express_shipping}. You'll get a tracking link by email as soon as your order ships.",
+   "Delivery times depend on the option you chose: {standard_shipping} for standard shipping and {express_shipping} for express. You can check the status anytime under 'My orders'."
+  ],
+  "complaint": [
+   "I'm really sorry about your experience. I want to make sure this gets the attention it deserves, so I'm connecting you with a member of our team.",
+   "Thanks for telling us, and I'm sorry things didn't go as expected. An agent will join the chat shortly to help you resolve it."
+  ],
+  "review": [
+   "We'd love to hear your thoughts! You can leave a review on the product page at {website}, under 'Write a review'.",
+   "Thanks for wanting to share your opinion! Just go to the product page, scroll down to 'Reviews' and tell us what you think."
+  ],
+  "check_invoice": [
+   "You can find all your invoices in 'My account' > 'My orders' at {website}. Just select the order you need.",
+   "Sure! Sign in at {website}, go to 'My orders' and click on the order to see its invoice."
+  ],
+  "get_invoice": [
+   "To download your invoice, go to 'My orders' at {website}, open the order and click 'Download invoice'.",
+   "No problem! Your invoice is available as a PDF in 'My orders'. If you can't find it, write to us at {support_email} and we'll send it to you."
+  ],
+  "newsletter_subscription": [
+   "Want to hear about new arrivals and special offers? Just enter your email at the bottom of {website} and click 'Subscribe'.",
+   "You can subscribe or unsubscribe anytime. To join, add your email at the bottom of our page, and to leave, click 'Unsubscribe' in any of our emails."
+  ],
+  "cancel_order": [
+   "You can cancel your order {cancellation_window}. Go to 'My orders' at {website}, select the order and click 'Cancel order'.",
+   "Sure, I can help with that. Open 'My orders', choose the order you want to cancel and click 'Cancel order'. If it has already shipped, you can return it within {return_window}."
+  ],
+  "change_order": [
+   "If your order hasn't shipped yet, you can change it from 'My orders' at {website}. Just open the order and click 'Edit order'.",
+   "Happy to help! Changes like size, color or quantity can be made {cancellation_window} from 'My orders'. If it's already on its way, you can return or exchange it once it arrives."
+  ],
+  "place_order": [
+   "Placing an order is easy! Add the items you like to your cart at {website}, click 'Checkout' and follow the steps to choose your shipping and payment method.",
+   "Just pick your items, choose your size and add them to your cart. When you're ready, click 'Checkout' to complete your purchase."
+  ],
+  "track_order": [
+   "You can track your order from 'My orders' at {website}. We also sent you a tracking link by email when your order shipped.",
+   "Sure! Sign in at {website} and go to 'My orders' to see where your package is. Standard orders usually arrive in {standard_shipping}."
+  ],
+  "check_payment_methods": [
+   "We accept Visa, Mastercard, American Express, PayPal and Apple Pay.",
+   "You can pay with any major credit or debit card, PayPal or Apple Pay. You'll see all the options at checkout."
+  ],
+  "payment_issue": [
+   "I'm sorry you're having trouble with your payment. Since this involves your billing details, I'm connecting you with an agent who can review it safely.",
+   "Thanks for letting us know. Payment issues need to be checked by our team, so I'm passing you to an agent who will help you right away."
+  ],
+  "check_refund_policy": [
+   "You can return any item within {return_window} of delivery for a full refund, as long as it's unworn and has its tags.",
+   "Our refund policy is simple: items can be returned within {return_window} in their original condition, and the refund goes back to your original payment method."
+  ],
+  "get_refund": [
+   "To request a refund, go to 'My orders' at {website}, select the order and click 'Return item'. Once we receive it, your refund will be processed in {refund_time}.",
+   "Sure! Start a return from 'My orders' and send the item back within {return_window}. We'll issue your refund as soon as it reaches us."
+  ],
+  "track_refund": [
+   "Refunds usually take {refund_time} to show up after we receive your return. You can check the status in 'My orders' at {website}.",
+   "Your refund is processed once your return arrives at our warehouse, and it may take {refund_time} to appear in your account. You can follow its status in 'My orders'."
+  ],
+  "exchange_item": [
+   "Of course! You can exchange any item within {return_window} of delivery for a different size or color. Go to 'My orders' at {website}, select the {prenda} and click 'Exchange item'. Exchanges are free as long as it's unworn and has its tags.",
+   "No problem! Just start an exchange from 'My orders', choose the new size or color, and send us the {prenda} within {return_window}. We'll ship the new one as soon as we receive it."
+  ],
+  "classify_image": [
+   "Sure! Please type the path of the image you want me to check, for example imagenes_prueba/dress_1.png.",
+   "Of course, I can help with that. Type the path of the photo of the item and I'll tell you what it is."
+  ],
+  "change_shipping_address": [
+   "If your order hasn't shipped yet, you can update the address from 'My orders' at {website}. For future orders, you can change it in 'My account' > 'Addresses'.",
+   "Sure! Go to 'My account' > 'Addresses' to update it. If you need to change the address of an order that's already on its way, please contact us at {support_email}."
+  ],
+  "set_up_shipping_address": [
+   "To add a shipping address, sign in at {website}, go to 'My account' > 'Addresses' and click 'Add new address'.",
+   "You can save one or more addresses in 'My account' > 'Addresses', so they're ready to choose at checkout."
+  ]
+ },
+ "INTENCIONES_SENSIBLES": [
+  "complaint",
+  "contact_human_agent",
+  "delete_account",
+  "payment_issue"
+ ],
+ "catalogo_entidades": {
+  "prenda": {
+   "jacket": [
+    "jacket",
+    "coat",
+    "hoodie",
+    "sweater"
+   ],
+   "shirt": [
+    "shirt",
+    "t-shirt",
+    "tshirt",
+    "blouse",
+    "top"
+   ],
+   "pants": [
+    "pants",
+    "jeans",
+    "trousers",
+    "shorts",
+    "leggings"
+   ],
+   "dress": [
+    "dress",
+    "skirt"
+   ],
+   "shoes": [
+    "shoes",
+    "sneakers",
+    "boots",
+    "sandals"
+   ],
+   "accessories": [
+    "hat",
+    "cap",
+    "scarf",
+    "belt",
+    "bag"
+   ]
+  },
+  "talla": {
+   "XS": [
+    "xs",
+    "extra small"
+   ],
+   "S": [
+    "small"
+   ],
+   "M": [
+    "medium"
+   ],
+   "L": [
+    "large"
+   ],
+   "XL": [
+    "xl",
+    "extra large"
+   ]
+  },
+  "color": {
+   "black": [
+    "black"
+   ],
+   "white": [
+    "white"
+   ],
+   "blue": [
+    "blue",
+    "navy"
+   ],
+   "red": [
+    "red"
+   ],
+   "green": [
+    "green"
+   ],
+   "gray": [
+    "gray",
+    "grey"
+   ]
+  },
+  "metodo_pago": {
+   "credit card": [
+    "credit card",
+    "debit card",
+    "visa",
+    "mastercard",
+    "amex"
+   ],
+   "paypal": [
+    "paypal"
+   ],
+   "apple pay": [
+    "apple pay"
+   ]
+  },
+  "tipo_envio": {
+   "standard": [
+    "standard",
+    "regular"
+   ],
+   "express": [
+    "express",
+    "fast",
+    "overnight"
+   ]
+  }
+ },
+ "PALABRAS_MOLESTIA": [
+  "upset",
+  "angry",
+  "furious",
+  "disappointed",
+  "disappointing",
+  "terrible",
+  "awful",
+  "horrible",
+  "worst",
+  "unacceptable",
+  "ridiculous",
+  "annoying",
+  "annoyed",
+  "frustrated",
+  "frustrating",
+  "broken",
+  "damaged",
+  "hole",
+  "ripped",
+  "torn",
+  "faded",
+  "dirty",
+  "nobody",
+  "no one",
+  "never arrived",
+  "still waiting",
+  "wrong item",
+  "not happy",
+  "poor quality"
+ ],
+ "MENSAJE_FALLBACK": "Sorry, I didn't catch that. Could you tell me what you need help with? I can help you with your orders, shipping, exchanges, returns and refunds, payments or your account.",
+ "NOMBRE_CLASE": {
+  "T-shirt/top": "t-shirt or top",
+  "Trouser": "pair of trousers",
+  "Pullover": "pullover",
+  "Dress": "dress",
+  "Coat": "coat",
+  "Sandal": "sandal",
+  "Shirt": "shirt",
+  "Sneaker": "sneaker",
+  "Bag": "bag",
+  "Ankle boot": "ankle boot"
+ }
+}

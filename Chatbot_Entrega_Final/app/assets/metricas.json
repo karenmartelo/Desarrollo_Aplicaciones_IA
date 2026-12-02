@@ -1,0 +1,180 @@
+{
+ "texto": {
+  "resumen": {
+   "Accuracy": 98.94,
+   "Precisión": 99.02,
+   "Recall": 98.56,
+   "F1-score": 98.77
+  },
+  "por_conjunto": [
+   {
+    "Conjunto": "Validación cruzada (5 partes)",
+    "Frases": 20000,
+    "Accuracy (%)": 98.55,
+    "Precisión (%)": 97.94,
+    "Recall (%)": 97.52,
+    "F1-score (%)": 97.71
+   },
+   {
+    "Conjunto": "Prueba del dataset (20 %)",
+    "Frases": 4927,
+    "Accuracy (%)": 99.15,
+    "Precisión (%)": 99.14,
+    "Recall (%)": 99.01,
+    "F1-score (%)": 99.06
+   },
+   {
+    "Conjunto": "Prueba del sector de ropa",
+    "Frases": 79,
+    "Accuracy (%)": 86.08,
+    "Precisión (%)": 86.3,
+    "Recall (%)": 86.07,
+    "F1-score (%)": 85.66
+   },
+   {
+    "Conjunto": "Prueba completa",
+    "Frases": 5006,
+    "Accuracy (%)": 98.94,
+    "Precisión (%)": 99.02,
+    "Recall (%)": 98.56,
+    "F1-score (%)": 98.77
+   }
+  ]
+ },
+ "chatbot": [
+  {
+   "Indicador": "Exactitud de intención (%)",
+   "Prueba del dataset": 99.09,
+   "Prueba del sector de ropa": 83.54
+  },
+  {
+   "Indicador": "Tasa de fallback (%)",
+   "Prueba del dataset": 0.14,
+   "Prueba del sector de ropa": 6.33
+  },
+  {
+   "Indicador": "Casos sensibles canalizados (%)",
+   "Prueba del dataset": 99.49,
+   "Prueba del sector de ropa": 71.43
+  },
+  {
+   "Indicador": "Conversaciones de prueba correctas",
+   "Prueba del dataset": "30 de 30",
+   "Prueba del sector de ropa": "-"
+  }
+ ],
+ "visual": {
+  "resumen": {
+   "Accuracy": 88.88,
+   "Precisión": 88.87,
+   "Recall": 88.88,
+   "F1-score": 88.83
+  },
+  "por_conjunto": [
+   {
+    "Conjunto": "Validación",
+    "Imágenes": 3000,
+    "Accuracy (%)": 88.9,
+    "Precisión (%)": 88.99,
+    "Recall (%)": 88.9,
+    "F1-score (%)": 88.89
+   },
+   {
+    "Conjunto": "Prueba",
+    "Imágenes": 10000,
+    "Accuracy (%)": 88.88,
+    "Precisión (%)": 88.87,
+    "Recall (%)": 88.88,
+    "F1-score (%)": 88.83
+   },
+   {
+    "Conjunto": "Prueba perturbada",
+    "Imágenes": 10000,
+    "Accuracy (%)": 81.97,
+    "Precisión (%)": 82.04,
+    "Recall (%)": 81.97,
+    "F1-score (%)": 81.97
+   },
+   {
+    "Conjunto": "Prueba por prenda del catálogo",
+    "Imágenes": 10000,
+    "Accuracy (%)": 93.59,
+    "Precisión (%)": null,
+    "Recall (%)": null,
+    "F1-score (%)": 93.28
+   }
+  ],
+  "por_clase": [
+   {
+    "Clase": "Shirt",
+    "Precisión": 0.721,
+    "Recall": 0.655,
+    "F1-score": 0.687,
+    "AUC": 0.957
+   },
+   {
+    "Clase": "T-shirt/top",
+    "Precisión": 0.832,
+    "Recall": 0.834,
+    "F1-score": 0.833,
+    "AUC": 0.987
+   },
+   {
+    "Clase": "Coat",
+    "Precisión": 0.79,
+    "Recall": 0.88,
+    "F1-score": 0.833,
+    "AUC": 0.987
+   },
+   {
+    "Clase": "Pullover",
+    "Precisión": 0.842,
+    "Recall": 0.845,
+    "F1-score": 0.844,
+    "AUC": 0.988
+   },
+   {
+    "Clase": "Dress",
+    "Precisión": 0.874,
+    "Recall": 0.866,
+    "F1-score": 0.87,
+    "AUC": 0.992
+   },
+   {
+    "Clase": "Sneaker",
+    "Precisión": 0.929,
+    "Recall": 0.947,
+    "F1-score": 0.938,
+    "AUC": 0.998
+   },
+   {
+    "Clase": "Ankle boot",
+    "Precisión": 0.958,
+    "Recall": 0.949,
+    "F1-score": 0.953,
+    "AUC": 0.999
+   },
+   {
+    "Clase": "Sandal",
+    "Precisión": 0.966,
+    "Recall": 0.961,
+    "F1-score": 0.963,
+    "AUC": 0.999
+   },
+   {
+    "Clase": "Trouser",
+    "Precisión": 0.991,
+    "Recall": 0.972,
+    "F1-score": 0.981,
+    "AUC": 1.0
+   },
+   {
+    "Clase": "Bag",
+    "Precisión": 0.983,
+    "Recall": 0.979,
+    "F1-score": 0.981,
+    "AUC": 0.999
+   }
+  ]
+ }
+}
