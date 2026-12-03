@@ -50,17 +50,44 @@ INFO_MODELO = {
     "vocabulario": len(vectorizador.vocabulary_),
 }
 
+# Reglas de palabras clave que complementan al modelo en intenciones que comparten muchas
+# palabras, como track_order y place_order, que en las frases de ropa obtuvieron el F1 más bajo.
+# Cada regla tiene el patrón que la activa, las palabras que la descartan y la intención.
+REGLAS_INTENCION = [
+    {
+        "intencion": "track_order",
+        "patron": r"\bwhere\b.*\b(order|orders|package|parcel|shipment)\b"
+                  r"|\btrack\w*\b.*\b(order|package|parcel|shipment)\b"
+                  r"|\b(order|package|shipment) status\b"
+                  r"|\bstatus of (my|the|an) (order|package|shipment)\b"
+                  r"|\bhas my (order|package) (shipped|arrived)\b",
+        "excluir": r"\b(place|buy|make|cancel|change|modify|refund|invoice|bill)\b",
+    },
+]
+
 # ------------------------------------------------------------
 # 2. Funciones del componente conversacional
 # ------------------------------------------------------------
 
+def aplicar_reglas(mensaje):
+    """
+    Devuelve la intención de la primera regla de palabras clave que coincide con el mensaje, o None.
+    """
+    texto = normalizar_texto(mensaje)
+    for regla in REGLAS_INTENCION:
+        if re.search(regla["patron"], texto) and not re.search(regla["excluir"], texto):
+            return regla["intencion"]
+    return None
+
+
 def detectar_intencion(mensaje):
     """
-    Devuelve la intención más probable, su probabilidad y las tres intenciones más probables.
+    Devuelve la intención más probable, su probabilidad, las tres intenciones más probables
+    y el origen de la decisión (modelo o regla de palabras clave).
     Si la probabilidad es menor al umbral la intención es "desconocida".
     """
     if not stems(mensaje):
-        return "desconocida", 0.0, []
+        return "desconocida", 0.0, [], "modelo"
 
     probabilidades = modelo.predict_proba(vectorizador.transform([mensaje]))[0]
     orden = probabilidades.argsort()[::-1][:3]
@@ -68,9 +95,15 @@ def detectar_intencion(mensaje):
 
     mejor_intencion = top3[0]["intencion"]
     probabilidad = top3[0]["probabilidad"]
+
+    # Si una regla de palabras clave coincide, se usa su intención
+    intencion_regla = aplicar_reglas(mensaje)
+    if intencion_regla and intencion_regla != mejor_intencion:
+        return intencion_regla, 1.0, top3, "regla de palabras clave"
+
     if probabilidad < config.UMBRAL_INTENCION:
-        return "desconocida", probabilidad, top3
-    return mejor_intencion, probabilidad, top3
+        return "desconocida", probabilidad, top3, "modelo"
+    return mejor_intencion, probabilidad, top3, "modelo"
 
 
 def detectar_entidades(mensaje):
@@ -131,12 +164,13 @@ def analizar_texto(mensaje):
     Análisis completo de un mensaje: intención, entidades y caso sensible.
     Es lo que usa el endpoint /chat y el agente.
     """
-    intencion, probabilidad, top3 = detectar_intencion(mensaje)
+    intencion, probabilidad, top3, origen = detectar_intencion(mensaje)
     entidades = detectar_entidades(mensaje)
     sensible, motivo = detectar_caso_sensible(mensaje, intencion)
     return {
         "intencion": intencion,
         "probabilidad": probabilidad,
+        "origen": origen,
         "top3": top3,
         "entidades": entidades,
         "caso_sensible": sensible,

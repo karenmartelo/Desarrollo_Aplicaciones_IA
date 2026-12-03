@@ -270,7 +270,7 @@ with tab_metricas:
     st.dataframe(pd.DataFrame(metricas["texto"]["por_conjunto"]), hide_index=True)
 
     st.subheader("Chatbot completo (modelo + umbral + regla de casos sensibles)")
-    st.dataframe(pd.DataFrame(metricas["chatbot"]), hide_index=True)
+    st.dataframe(pd.DataFrame(metricas["chatbot"]).astype(str), hide_index=True)
 
     st.subheader("Clasificador visual (EfficientNet-B0 con transferencia de aprendizaje)")
     columnas = st.columns(4)
@@ -376,8 +376,9 @@ API REST de Flask, donde un **agente híbrido** decide en cada turno qué compon
   foto antes de resolver un cambio, completar ese cambio cuando llega la foto u ofrecer un agente humano cuando el
   cliente no ha sido entendido dos veces seguidas.
 
-El componente conversacional usa NLTK y un clasificador SVM con Bag of Words para reconocer 29 intenciones, y el
-componente visual usa EfficientNet-B0 con transferencia de aprendizaje para reconocer 10 tipos de prendas.
+El componente conversacional usa NLTK y un clasificador SVM con Bag of Words para reconocer 29 intenciones,
+complementado con reglas de palabras clave para intenciones que comparten muchas palabras, como el rastreo de un
+pedido, y el componente visual usa EfficientNet-B0 con transferencia de aprendizaje para reconocer 10 tipos de prendas.
 """)
 
     st.header("Uso responsable")

@@ -4,8 +4,9 @@ Aplicación web que integra un chatbot con procesamiento de lenguaje natural, un
 transferencia de aprendizaje y un agente inteligente híbrido que coordina ambos componentes. La interfaz está
 hecha en Streamlit y los modelos se sirven con una API REST en Flask.
 
-**Aplicación:** _URL de Streamlit Community Cloud_
-**API:** _URL de Cloudflare Tunnel (cambia cada vez que se levanta el túnel)_
+**Aplicación:** https://ourstore.streamlit.app
+
+**API:** URL de Cloudflare Tunnel, que cambia cada vez que se levanta el túnel y se configura en los Secrets de la aplicación
 
 ![Arquitectura](docs/arquitectura.png)
 
@@ -16,7 +17,7 @@ Proyecto_Final/
 ├── api/                          API REST en Flask (corre en el equipo local con GPU)
 │   ├── api.py                    endpoints, manejo de errores y registro de cada petición
 │   ├── agente.py                 agente híbrido: percepción, capa reactiva, capa deliberativa y acción
-│   ├── clasificador_texto.py     intenciones (SVM + Bag of Words), entidades y casos sensibles
+│   ├── clasificador_texto.py     intenciones (SVM + Bag of Words y reglas de palabras clave), entidades y casos sensibles
 │   ├── clasificador_visual.py    prendas (EfficientNet-B0) y filtro de dominio (EfficientNet-B0 de ImageNet)
 │   ├── preparacion.py            recorte de la prenda y ajuste de fotos reales al formato Fashion-MNIST
 │   ├── validacion.py             validación de las imágenes que sube el usuario
@@ -36,6 +37,7 @@ Proyecto_Final/
 ├── pruebas/
 │   ├── evaluar_fotos_reales.py   accuracy del clasificador visual con fotos reales
 │   └── fotos_reales/             fotos de Unsplash y Pexels organizadas por clase
+├── iniciar_local.bat             abre la API y la aplicación en el equipo local
 └── docs/
     └── arquitectura.png          diagrama de arquitectura
 ```
@@ -134,3 +136,7 @@ Los umbrales están en `api/config.py`. El recorte automático de la prenda est�
 evaluación con fotos reales la preparación original obtuvo mejor accuracy por prenda, y se puede activar con la
 variable de entorno `RECORTE_AUTOMATICO=1`. El filtro de dominio se puede desactivar con la variable de entorno
 `FILTRO_DOMINIO=0` y su umbral se ajusta con `UMBRAL_DOMINIO` (0.20 por defecto).
+
+Las reglas de palabras clave que complementan al clasificador de intenciones están en la lista `REGLAS_INTENCION`
+de `api/clasificador_texto.py`; cada regla tiene el patrón que la activa, las palabras que la descartan y la
+intención que asigna, de forma que se pueden agregar nuevas reglas sin reentrenar el modelo.

@@ -74,7 +74,8 @@ def atender(mensaje="", imagen=None, estado=None):
         resultado.update({"intencion": texto["intencion"], "probabilidad": texto["probabilidad"],
                           "top3_intenciones": texto["top3"], "entidades": texto["entidades"]})
         paso("percepción", "Clasifica la intención del texto",
-             f"{texto['intencion']} (probabilidad {texto['probabilidad']}), entidades: {texto['entidades'] or 'ninguna'}")
+             f"{texto['intencion']} ({texto['origen']}, probabilidad {texto['probabilidad']}), "
+             f"entidades: {texto['entidades'] or 'ninguna'}")
 
     validacion = None
     dominio = None
